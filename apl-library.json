@@ -1,0 +1,20 @@
+{
+  "name": "conan_unified_api",
+  "package": "conan-unified-api",
+  "version": "1.0.0",
+  "title": "مكتبة conan_unified_api — مكتبة conan_unified_api للغة APL للغة APL",
+  "description": "مكتبة conan_unified_api للغة APL. كلمات عربية للغة APL تلف حزمة conan_unified_api.",
+  "entry": "conan_unified_api_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "conan-unified-api"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "conan_unified_api"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-conan_unified_api"
+}
