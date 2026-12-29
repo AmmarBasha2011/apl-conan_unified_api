@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة conan_unified_api للغة APL
 
 مكتبة conan_unified_api للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `conan_unified_api`.
